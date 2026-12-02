@@ -1,0 +1,66 @@
+[
+  {
+    "viewport": "desktop",
+    "title_equal": true,
+    "body_equal": true,
+    "css_equal": true,
+    "screen_different_pixels": 0,
+    "screen_total_pixels": 1296000,
+    "nav": {
+      "original": [
+        true,
+        true
+      ],
+      "refactor": [
+        true,
+        true
+      ]
+    },
+    "chat": {
+      "original": [
+        true,
+        "Hola. Puedo ayudarte a conocer la trayectoria profesional, las experiencias, las competencias y la formación de Hèctor T"
+      ],
+      "refactor": [
+        true,
+        "Hola. Puedo ayudarte a conocer la trayectoria profesional, las experiencias, las competencias y la formación de Hèctor T"
+      ]
+    },
+    "errors": {
+      "original": [],
+      "refactor": []
+    }
+  },
+  {
+    "viewport": "mobile",
+    "title_equal": true,
+    "body_equal": true,
+    "css_equal": true,
+    "screen_different_pixels": 0,
+    "screen_total_pixels": 329160,
+    "nav": {
+      "original": [
+        true,
+        true
+      ],
+      "refactor": [
+        true,
+        true
+      ]
+    },
+    "chat": {
+      "original": [
+        true,
+        "Hola. Puedo ayudarte a conocer la trayectoria profesional, las experiencias, las competencias y la formación de Hèctor T"
+      ],
+      "refactor": [
+        true,
+        "Hola. Puedo ayudarte a conocer la trayectoria profesional, las experiencias, las competencias y la formación de Hèctor T"
+      ]
+    },
+    "errors": {
+      "original": [],
+      "refactor": []
+    }
+  }
+]
